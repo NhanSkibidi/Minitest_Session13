@@ -11,19 +11,14 @@ while True:
 4. Xóa nhân viên khỏi hệ thống
 5. Thoát chương trình
 """)
-    try:
-        choose = int(input("Chọn 1 - 5: "))
-    except ValueError:
-        print("Lỗi: Vui lòng nhập số từ 1-5")
-        continue
-
+    choose = int(input("Chọn 1 - 5: "))
     match choose:
         case 1:
             while True:
                 name = input("Nhập tên nhân viên: ").strip()
                 if name:
                     break
-                print("Lỗi: Tên không được để trống. Vui lòng nhập lại.")
+                print("Tên không được để trống")
 
             while True:
                 try:
